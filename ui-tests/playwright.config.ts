@@ -73,7 +73,7 @@ export default defineConfig({
   /* Run your local dev server before starting the tests */
   // webServer: {
   //   command: 'npm run start',
-     baseURL: 'http://localhost:3000',
+    baseURL: 'https://automationexercise.com/api',
   //   reuseExistingServer: !process.env.CI,
   // },
 });
