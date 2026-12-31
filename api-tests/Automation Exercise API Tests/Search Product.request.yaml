@@ -1,0 +1,34 @@
+$kind: http-request
+url: "{{baseUrl}}/searchProduct"
+method: POST
+body:
+  type: urlencoded
+  content:
+    search_product: top
+scripts:
+  - type: afterResponse
+    code: "pm.test(\"Status code is 200\", function () {\r
+
+      \    pm.response.to.have.status(200);\r
+
+      });\r
+
+      \r
+
+      pm.test(\"Products are returned\", function () {\r
+
+      \    const jsonData = pm.response.json();\r
+
+      \    pm.expect(jsonData.products.length).to.be.greaterThan(0);\r
+
+      });\r
+
+      pm.test(\"API response code is 200\", function () {\r
+
+      \    const jsonData = pm.response.json();\r
+
+      \    pm.expect(jsonData.responseCode).to.eql(200);\r
+
+      });"
+    language: text/javascript
+order: 3000

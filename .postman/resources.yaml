@@ -1,0 +1,17 @@
+# Use this workspace to collaborate
+workspace:
+  id: 533134a9-fd74-4e11-88e9-ecba824c454d
+
+localResources:
+  collections:
+    - ../api-tests/Automation Exercise API Tests
+  environments:
+    - ../api-tests/Automation Exercise.environment.yaml
+
+# Each entry here maps a local resource to one or more corresponding objects in Postman Cloud
+
+cloudResources:
+  collections:
+    ../api-tests/Automation Exercise API Tests: 57999419-e94ca36b-98e7-42f1-a6c7-881731c8bc46
+  environments:
+    ../api-tests/Automation Exercise.environment.yaml: 57999419-16ec22f5-705c-4600-b5a7-7a21f8bd4118

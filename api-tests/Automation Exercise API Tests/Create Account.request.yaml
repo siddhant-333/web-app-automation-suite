@@ -1,0 +1,41 @@
+$kind: http-request
+url: "{{baseUrl}}/createAccount"
+method: POST
+body:
+  type: urlencoded
+  content:
+    name: Test User
+    email: sdaxigDYUo@gmail.com
+    password: wdqivqouiii
+    title: mr.
+    birth_date: 07/08/2000
+    birth_month: "8"
+    birth_year: "2000"
+    firstname: dcbsdqw
+    lastname: fesferfre
+    phone: "476382678"
+    address1: acesa
+    address2: dac
+    city: scxAq
+    state: Szc
+    zipcode: CSACS
+    country: CzsCZA
+    company: C XZCSD
+    mobile_number: "89783971973912"
+scripts:
+  - type: afterResponse
+    code: "pm.test(\"Status code is 200\", function () {\r
+
+      \    pm.expect(pm.response.json().responseCode).to.eql(200);\r
+
+      });\r
+
+      \r
+
+      pm.test(\"new user created\", function () {\r
+
+      \    pm.expect(pm.response.json().message).to.eql(\"new user created\");\r
+
+      });"
+    language: text/javascript
+order: 5000

@@ -1,0 +1,37 @@
+$kind: http-request
+url: "{{baseUrl}}/verifyLogin"
+method: POST
+body:
+  type: urlencoded
+  content:
+    email: sdaxigDYUo@gmail.com
+    password: wdqivqouiii
+scripts:
+  - type: afterResponse
+    code: "pm.test(\"Status code is 200\", function () {\r
+
+      \    pm.response.to.have.status(200);\r
+
+      });\r
+
+      \r
+
+      pm.test(\"User exists\", function () {\r
+
+      \    const jsonData = pm.response.json();\r
+
+      \    pm.expect(jsonData.message).to.eql(\"User exists!\");\r
+
+      });\r
+
+      \r
+
+      pm.test(\"API response code is 200\", function () {\r
+
+      \    const jsonData = pm.response.json();\r
+
+      \    pm.expect(jsonData.responseCode).to.eql(200);\r
+
+      });"
+    language: text/javascript
+order: 6000
