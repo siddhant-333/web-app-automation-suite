@@ -2,7 +2,7 @@
 
 End-to-end API and UI test automation framework targeting **[Automation Exercise](https://www.automationexercise.com/)**, built with **Postman**, **Newman**, **Playwright (TypeScript)**, and **GitHub Actions**.
 
-This repository combines contract-level REST API verification with browser-based UI automation to validate status codes, response payloads, business logic, and core user workflows in a single structured QA suite.
+This repository combines REST API verification with browser-based UI automation to validate status codes, response payloads, business logic, and core user workflows in a single structured QA suite.
 
 ---
 
